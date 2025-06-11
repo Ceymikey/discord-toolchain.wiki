@@ -30,6 +30,7 @@ public class TestClass {
 ### Embed safety
 Soon
 
+## Text (basic content)
 ### Basic text usage
 Want to send a basic message? Not a problem! Simply call MessageBuilder#sendPlain
 ```java
