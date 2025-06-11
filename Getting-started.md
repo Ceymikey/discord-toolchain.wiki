@@ -1,6 +1,7 @@
 ### Adding the library
 
-How to add the library to your project. Its available for both maven and gradle
+> :information_source: **Note:** All integrations (Kotlin/Groovy DSL, SBT) can be found on the official [repo](https://repo.ceymikey.dev/#/releases/dev/ceymikey/injectionlib)
+
 #### Gradle implementation
 ```gradle
 repositories {
@@ -26,7 +27,7 @@ dependencies {
         <dependency>
             <groupId>dev.ceymikey</groupId>
             <artifactId>injectionlib</artifactId>
-            <version>1.0.3</version>
+            <version>{VERSION}</version>
         </dependency>
     </dependencies>
 
