@@ -1,3 +1,4 @@
+## Embeds
 ### Basic embed usage
 Basic usage of the library in your projects code. The library provides you an option to build
 an embed using the `EmbedBuilder` class and choose when to send it using the `inject` method call.
@@ -25,6 +26,9 @@ public class TestClass {
     }
 }
 ```
+
+### Embed safety
+Soon
 
 ### Basic text usage
 Want to send a basic message? Not a problem! Simply call MessageBuilder#sendPlain
